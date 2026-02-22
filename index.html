@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Picked Shop</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- navbar -->
+<nav class="navbar navbar-expand-lg bg-light">
+  <div class="container">
+    
+    <img src="./assets/logo.png" width="40" class="me-2">
+    <a class="navbar-brand fw-bold" href="#home">Picked</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav gap-lg-4 text-center">
+
+        <li class="nav-item">
+          <a class="nav-link" href="#home">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#shop">Shop</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#vegetables">Vegetables</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+       <li class="nav-item">
+          <a href="#cart" class="btn btn-success fw-bold ms-lg-3 px-4">
+            Add to Cart
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- carousel -->
+<div class="container my-5">
+  <div id="vegCarousel" class="carousel slide" data-bs-ride="carousel">
+
+  
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#vegCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#vegCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#vegCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+     
+      <div class="carousel-item active">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center">
+            <img src="./assets/vegetable3.webp" class="img-fluid" alt="">
+          </div>
+          <div class="col-md-6 text-center text-md-start">
+            <h1>Vegetables <span class="text-success">Shop</span></h1>
+            <p>Fresh and healthy vegetables available here.</p>
+            <button class="btn btn-dark me-2">Buy Now</button>
+            <button class="btn btn-outline-dark">Read More</button>
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="carousel-item">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center">
+            <img src="./assets/vegetable2.webp" class="img-fluid" alt="">
+          </div>
+          <div class="col-md-6 text-center text-md-start">
+            <h1>Fresh <span class="text-success">Fruits</span></h1>
+            <p>Healthy and organic fruits available here.</p>
+            <button class="btn btn-dark me-2">Buy Now</button>
+            <button class="btn btn-outline-dark">Read More</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="carousel-item Home">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center">
+            <img src="./assets/vegies.webp" class="img-fluid" alt="">
+          </div>
+          <div class="col-md-6 text-center text-md-start">
+            <h1>Organic <span class="text-success">Food</span></h1>
+            <p>Best organic products for your health.</p>
+            <button class="btn btn-dark me-2">Buy Now</button>
+            <button class="btn btn-outline-dark">Read More</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    
+    <button class="carousel-control-prev" type="button" data-bs-target="#vegCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+    </button>
+
+
+    <button class="carousel-control-next" type="button" data-bs-target="#vegCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+    </button>
+
+  </div>
+</div>
+
+<main>
+
+
+<section class="text-center py-5 About">
+  <div class="container">
+    <img src="./assets/image.png" width="72" class="mb-3">
+    <h2 class="fw-bold mb-3">About our Shop</h2>
+    <img src="./assets/cabbage.png">
+
+    <div class="col-lg-6 mx-auto">
+     <p class="text-muted">
+          Welcome to <strong>Picked</strong>, your trusted destination for farm-fresh vegetables delivered straight to your home. 
+          We are committed to providing healthy, organic, and hand-picked vegetables sourced directly from local farmers.
+        </p>
+
+        <p class="text-muted">
+          Our mission is to promote healthy living by ensuring every family has access to fresh, chemical-free, and high-quality produce. 
+          From leafy greens to seasonal vegetables, we carefully select and deliver the best products daily.
+        </p>
+      <button class="btn btn-success px-4">Explore More</button>
+    </div>
+  </div>
+</section>
+
+
+ <section class="py-5 bg-light Shop">
+  <div class="container">
+
+
+    <div class="text-center mb-5">
+       <img src="./assets/image.png" width="72" class="mb-3">
+      <h2 class="fw-bold">Our Vegetables</h2>
+      <p class="text-muted">
+        Quickly design and customize responsive mobile-first sites
+      </p>
+    </div>
+
+    <div class="row justify-content-center g-4">
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="product-card text-center h-100">
+          <img src="./assets/tomato.png" class="img-fluid product-img">
+          <h6 class="price">$10</h6>
+          <h5 class="fw-bold">Tomato</h5>
+          <p class="weight">1 kg</p>
+          <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+          <button class="btn btn-buy">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="product-card text-center h-100">
+          <img src="./assets/cabage.png" class="img-fluid product-img">
+          <h6 class="price">$10</h6>
+          <h5 class="fw-bold">Cabbage</h5>
+          <p class="weight">1 kg</p>
+          <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+          <button class="btn btn-buy">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="product-card text-center h-100">
+          <img src="./assets/bringal.png" class="img-fluid product-img">
+          <h6 class="price">$10</h6>
+          <h5 class="fw-bold">Eggplant</h5>
+          <p class="weight">1 kg</p>
+          <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+          <button class="btn btn-buy">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="product-card text-center h-100">
+          <img src="./assets/ladyFinger.png" class="img-fluid product-img">
+          <h6 class="price">$10</h6>
+          <h5 class="fw-bold">Lady-finger</h5>
+          <p class="weight">1 kg</p>
+          <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+          <button class="btn btn-buy">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="product-card text-center h-100">
+          <img src="./assets/bottlegaurd.png" class="img-fluid product-img">
+          <h6 class="price">$10</h6>
+          <h5 class="fw-bold">Bottle-Gourd</h5>
+          <p class="weight">1 kg</p>
+          <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+          <button class="btn btn-buy">Buy Now</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="row justify-content-center g-4 mt-2">
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="product-card text-center h-100">
+          <img src="./assets/potato.png" class="img-fluid product-img">
+          <h6 class="price">$10</h6>
+          <h5 class="fw-bold">Potato</h5>
+          <p class="weight">1 kg</p>
+          <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+          <button class="btn btn-buy">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="product-card text-center h-100">
+          <img src="./assets/capsicum.png" class="img-fluid product-img">
+          <h6 class="price">$10</h6>
+          <h5 class="fw-bold">Capsicum</h5>
+          <p class="weight">1 kg</p>
+          <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+          <button class="btn btn-buy">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="product-card text-center h-100">
+          <img src="./assets/pumkin.png" class="img-fluid product-img">
+          <h6 class="price">$10</h6>
+          <h5 class="fw-bold">Pumpkin-Patch</h5>
+          <p class="weight">1 kg</p>
+          <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+          <button class="btn btn-buy">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="product-card text-center h-100">
+          <img src="./assets/chilli.png" class="img-fluid product-img">
+          <h6 class="price">$10</h6>
+          <h5 class="fw-bold">Green chilli</h5>
+          <p class="weight">1 kg</p>
+          <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+          <button class="btn btn-buy">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="product-card text-center h-100">
+          <img src="./assets/radish.png" class="img-fluid product-img">
+          <h6 class="price">$10</h6>
+          <h5 class="fw-bold">Kof-Radish</h5>
+          <p class="weight">1 kg</p>
+          <p class="desc">adipiscing elit, sed do eiusmod tempor</p>
+          <button class="btn btn-buy">Buy Now</button>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<section class="text-center py-5">
+  <div class="container">
+    <img src="./assets/image.png" width="72" class="mb-3">
+    <h2 class="fw-bold mb-3">Why Choose Us</h2>
+    <img src="./assets/veggies.png">
+
+    <div class="col-lg-6 mx-auto">
+     <p class="text-muted small">
+            Every product is carefully inspected to maintain high quality standards.
+          </p>
+           <p class="text-muted small">
+            We source vegetables directly from trusted farmers to ensure maximum freshness.
+          </p>
+      <button class="btn btn-success px-4">Explore More</button>
+    </div>
+  </div>
+</section>
+<section class="py-5 bg-light">
+  <div class="container">
+
+ 
+    <div class="text-center mb-5">
+      <img src="./assets/image.png">
+      <h2 class="fw-bold">Contact Us</h2>
+      <p class="text-muted">We’d love to hear from you</p>
+    </div>
+
+    <div class="row g-4 align-items-stretch">
+
+      <!-- Contact Form -->
+      <div class="col-lg-6">
+        <div class="contact-card h-100 p-4 bg-white shadow-sm rounded">
+          <h5 class="mb-4">Send Message</h5>
+          <form>
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <input type="text" class="form-control" placeholder="Your Name">
+              </div>
+              <div class="col-md-6 mb-3">
+                <input type="email" class="form-control" placeholder="Your Email">
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Subject">
+            </div>
+
+            <div class="mb-3">
+              <textarea class="form-control" rows="5" placeholder="Your Message"></textarea>
+            </div>
+
+            <button class="btn btn-success w-100 py-2">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Google Map -->
+      <div class="col-lg-6">
+        <div class="contact-card h-100 shadow-sm rounded overflow-hidden">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.478805041627!2d78.47406237468672!3d17.38504458349101!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb99b3aab2a0b7%3A0x6cfae2fa0b3e5d14!2sHyderabad!5e0!3m2!1sen!2sin!4v1700000000000"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<footer class="bg-dark text-white pt-5">
+  <div class="container-fluid px-5">
+    <div class="row align-items-start gy-4">
+
+      <!-- Address -->
+      <div class="col-md-4">
+        <h4 class="fw-bold mb-4">Address</h4>
+
+        <div class="d-flex align-items-center mb-3">
+          <i class="bi bi-geo-alt-fill fs-5 me-3"></i>
+          <span>Hyderabad</span>
+        </div>
+
+        <div class="d-flex align-items-center mb-3">
+          <i class="bi bi-telephone-fill fs-5 me-3"></i>
+          <span>+91 9876543210</span>
+        </div>
+
+        <div class="d-flex align-items-center">
+          <i class="bi bi-envelope-fill fs-5 me-3"></i>
+          <span>Vegies@gmail.com</span>
+        </div>
+      </div>
+
+      <!-- Social Links -->
+      <div class="col-md-4">
+        <h4 class="fw-bold mb-4">Social link</h4>
+
+        <a href="index.html" class="d-flex align-items-center text-white text-decoration-none mb-3">
+          <i class="bi bi-facebook fs-5 me-3"></i> Facebook
+        </a>
+
+        <a href="index.html" class="d-flex align-items-center text-white text-decoration-none mb-3">
+          <i class="bi bi-twitter fs-5 me-3"></i> Twitter
+        </a>
+
+        <a href="index.html" class="d-flex align-items-center text-white text-decoration-none mb-3">
+          <i class="bi bi-instagram fs-5 me-3"></i> Instagram
+        </a>
+
+        <a href="index.html" class="d-flex align-items-center text-white text-decoration-none">
+          <i class="bi bi-linkedin fs-5 me-3"></i> LinkedIn
+        </a>
+      </div>
+
+     
+      <div class="col-md-4">
+        <h4 class="fw-bold mb-4">Newsletter</h4>
+
+        <form action="index.html" class="d-flex">
+          <input type="email" class="form-control me-2" placeholder="Enter Your Email" required>
+          <button type="submit" class="btn btn-success rounded-pill px-4">
+            Subscribe
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+
+    <div class="text-center border-top border-secondary mt-5 py-3">
+      © 2026 All Rights Reserved.
+    </div>
+
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
